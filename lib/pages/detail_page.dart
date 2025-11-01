@@ -22,7 +22,7 @@ class DetailPage extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             _buildRow("IPK Saat Ini", "4.00"),
-            _buildRow("Total SKS Lulus", "146"),
+            _buildRow("Total SKS", "146"),
             _buildRow("Semester Aktif", "7"),
             const SizedBox(height: 30),
             ElevatedButton.icon(
